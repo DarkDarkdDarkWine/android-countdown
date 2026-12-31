@@ -2,13 +2,17 @@
 
 记下公历纪念日、农历生日和每周的约定。首页按下一次发生的日期排序，桌面小组件可以只显示标星的日子。所有记录保存在手机里，无需账号，也不需要联网。
 
-**Android 9 及以上** · v1.0.1 · [记一个日子](#记一个日子) · [重复规则](#重复规则) · [备份与换机](#备份与换机) · [从源码构建](#从源码构建)
+**[下载 APK · v1.0.1](https://github.com/DarkDarkdDarkWine/android-countdown/releases/download/v1.0.1/countdown-1.0.1.apk)** · **Android 9 及以上** · [发行说明](https://github.com/DarkDarkdDarkWine/android-countdown/releases/tag/v1.0.1) · [SHA-256](https://github.com/DarkDarkdDarkWine/android-countdown/releases/download/v1.0.1/SHA256SUMS.txt)
+
+[记一个日子](#记一个日子) · [重复规则](#重复规则) · [备份与换机](#备份与换机) · [从源码构建](#从源码构建) · [许可](#许可)
 
 <p align="center">
   <img src="docs/screenshots/list.png" width="31%" alt="倒数日首页，最近的日子、接下来和已过去的活动">
   <img src="docs/screenshots/lunar.png" width="31%" alt="选择农历八月十五，下面显示对应的公历日期">
   <img src="docs/screenshots/widget.png" width="31%" alt="桌面小组件预览和仅显示标星的日子选项">
 </p>
+
+**安装与更新**　用安卓手机打开下载的 `.apk` 文件。同一签名的旧版可以直接覆盖安装。如需卸载，请先[导出本地备份](#备份与换机)，以免丢失记录。
 
 ## 记一个日子
 
@@ -65,7 +69,7 @@
 
 ## 从源码构建
 
-应用 ID 为 `cn.local.daysnote`。项目使用原生 Java、Android 系统自带的农历日历和 [build.sh](build.sh)，无需 Gradle。仓库提供源码，不含预编译 APK 或签名密钥。
+应用 ID 为 `cn.local.daysnote`。项目使用原生 Java、Android 系统自带的农历日历和 [build.sh](build.sh)，无需 Gradle。仓库不包含发布签名私钥。
 
 以下步骤适用于 macOS。准备 JDK 17、Android SDK Platform 35、Build Tools 37.0.0 和系统工具 `openssl`、`zip`、`shasum`。将 `JAVA_HOME` 和 `ANDROID_SDK_ROOT` 分别指向 JDK 与 SDK 的安装目录，确认项目的上级目录可写。
 
@@ -96,6 +100,17 @@ bash build.sh
 | 小组件布局与跨日更新 | [DaysWidget.java](src/cn/local/daysnote/DaysWidget.java) |
 
 </details>
+
+## 许可
+
+项目作者拥有版权的代码、文档和素材采用 [MIT + NO CLAUDE 1.0](LICENSE)（`LicenseRef-MITNC-1.0`）。APK 内附完整许可文本，位于 `assets/LICENSE`。
+
+- **使用与分发**　符合许可条件的用户可以使用、修改和分发本项目。分发副本或实质性部分时须保留版权声明、许可声明及第 2 条。衍生作品也须遵守第 2 条。
+- **排除范围**　第 2 条不向 Anthropic、其关联方、代表它们行事的人员及为其利益运行的 Claude 等系统授权。独立用户为自己使用项目时仍可自行选择工具，但不能借此授权 Anthropic 留存或训练，详见第 2(c) 条。
+
+由于限制了授权对象，[MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE)属于源码可用许可，不符合 [OSI 的开源定义](https://opensource.org/osd)。
+
+农历换算使用 Android 系统接口。仓库中的[示例备份](docs/example.json)使用虚构记录。你在手机中创建的记录和导出的备份不属于项目许可范围。
 
 ---
 
