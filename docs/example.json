@@ -1,0 +1,52 @@
+{
+  "format": "daysnote",
+  "version": 1,
+  "events": [
+    {
+      "title": "新年看日出",
+      "year": 2027,
+      "month": 1,
+      "day": 1,
+      "star": true,
+      "repeat": 0
+    },
+    {
+      "title": "周末读书会",
+      "year": 2027,
+      "month": 1,
+      "day": 9,
+      "repeat": 3
+    },
+    {
+      "title": "去看摄影展",
+      "year": 2027,
+      "month": 1,
+      "day": 17,
+      "star": true,
+      "repeat": 0
+    },
+    {
+      "title": "除夕家宴",
+      "year": 2027,
+      "month": 2,
+      "day": 5,
+      "repeat": 0
+    },
+    {
+      "title": "中秋团圆",
+      "year": 2026,
+      "month": 8,
+      "day": 15,
+      "lunar": true,
+      "star": true,
+      "repeat": 1
+    },
+    {
+      "title": "第一次跑完半马",
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "repeat": 0
+    }
+  ]
+}
