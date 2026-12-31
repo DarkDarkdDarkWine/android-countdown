@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wd_description">查看今天和即将到来的日子，点按打开倒数日。</string>
+    <string name="wd_upcoming">即将到来</string>
+    <string name="wd_today">今天</string>
+    <string name="wd_tomorrow">明天</string>
+    <string name="wd_unit">天</string>
+    <string name="wd_starred">重要</string>
+    <string name="wd_empty">还没有即将到来的日子</string>
+    <string name="wd_empty_hint">轻点这里，添加一个日子</string>
+    <string name="wd_star_empty">近期没有标为重要的日子</string>
+    <string name="wd_star_hint">轻点打开倒数日，给日子标星</string>
+</resources>
